@@ -1,0 +1,875 @@
+/* ==================================================
+   A. Colour Palette
+   ================================================== */
+
+:root {
+    --site-primary: #42364b;
+    --site-secondary: #715d84;
+    --site-background: #fdfbf7;
+    --site-surface-muted: #eae4ee;
+    --site-accent: #b7a285;
+    --site-text: #302c32;
+    --site-border: #ddd4c9;
+    --site-surface-soft: #f3eff5;
+    --site-text-muted: #65576c;
+    --site-lavender-border: #c8bcd2;
+    --site-footer-divider: #716478;
+    --site-active-accent: #927a55;
+}
+
+/* ==================================================
+   B. Typography
+   ================================================== */
+
+/* Body text */
+body {
+    font-family: "Figtree", Arial, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--site-text);
+    background-color: var(--site-background);
+}
+
+/* Headings */
+h1, h2, h3 {
+    font-family: "Lora", Georgia, serif;
+    color: var(--site-primary);
+    font-weight: 400;
+}
+
+h2 {
+    font-size: 2.25rem;
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-size: 1.4rem;
+}
+
+/* ==================================================
+   C. General Layout and Shared Styles
+   ================================================== */
+
+/* Section spacing */
+.cv-section {
+    padding: 65px 0;
+}
+
+/* Section labels */
+.section-label {
+    font-size: 1rem;
+    color: var(--site-secondary);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* Decorative accent lines */
+.accent-line {
+    width: 50px;
+    border-top: 2px solid var(--site-accent);
+    margin: 15px 0;
+}
+
+/* ==================================================
+   D. Navigation Bar
+   ================================================== */
+
+/* Navigation bar background and spacing */
+.navbar {
+    background-color: var(--site-background);
+    padding: 8px 0;
+    border-bottom: 1px solid var(--site-border);
+}
+
+/* Navigation links */
+.navbar .nav-link {
+    color: var(--site-primary);
+    font-size: 1rem;
+    line-height: 1.5;
+    padding: 8px 14px;
+    margin: 0 4px;
+}
+
+/* Hover state */
+.navbar .nav-link:hover {
+    background-color: transparent;
+    color: var(--site-secondary);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+/* Active state */
+.navbar .nav-link.active {
+    color: var(--site-primary);
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 5px;
+}
+
+/* Keyboard accessibility */
+.navbar .nav-link:focus-visible {
+    outline: 2px solid var(--site-primary);
+    outline-offset: 2px;
+}
+
+/* Anchor link scrolling offset */
+html {
+    scroll-padding-top: 75px;
+}
+
+/* ==================================================
+   E. Hero Banner and Profile
+   ================================================== */
+
+/* Hero banner background */
+.hero-banner {
+    background-color: var(--site-primary);
+    color: var(--site-background);
+    padding: 75px 0;
+}
+
+/* Portfolio label */
+.hero-label {
+    color: #d6c5a9;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+/* Name */
+.hero-banner h1 {
+    font-size: 4.5rem;
+    color: var(--site-background);
+    margin-bottom: 25px;
+}
+
+/* Hero accent line */
+.hero-banner .accent-line {
+    width: 65px;
+}
+
+/* Professional headline */
+.hero-subtitle {
+    color: var(--site-surface-muted);
+    font-size: 1.2rem;
+    margin-bottom: 0;
+}
+
+/* Profile introduction */
+.profile-intro {
+    background-color: var(--site-background);
+}
+
+/* Profile heading */
+.profile-intro h2 {
+    margin-bottom: 12px;
+}
+
+/* Profile accent line */
+.profile-intro .accent-line {
+    width: 48px;
+    margin: 0 0 12px;
+}
+
+/* Profile lead paragraph */
+.profile-lead {
+    font-size: 1.35rem;
+    color: var(--site-primary);
+    margin-bottom: 20px;
+}
+
+/* ==================================================
+   F. Education
+   ================================================== */
+
+/* Education background */
+#education {
+    background-color: var(--site-surface-muted);
+}
+
+/* Education table */
+.education-table {
+    margin-bottom: 0;
+}
+
+/* Table cells and horizontal dividers */
+#education td {
+    background-color: transparent;
+    color: var(--site-text);
+    border-bottom: 1px solid var(--site-lavender-border);
+    vertical-align: top;
+    padding: 20px 15px;
+}
+
+/* Graduation year */
+.education-year {
+    width: 18%;
+    font-family: "Lora", Georgia, serif;
+}
+
+.education-year span {
+    font-size: 2rem;
+    font-weight: 400;
+    color: var(--site-secondary);
+}
+
+/* Graduation month */
+.education-year p {
+    font-family: "Figtree", Arial, sans-serif;
+    font-size: 1rem;
+    color: var(--site-text-muted);
+}
+
+/* University name */
+#education h3 {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+}
+
+/* Degree */
+.education-degree {
+    font-size: 1.15rem;
+    font-weight: 400;
+}
+
+/* Location and additional information */
+.education-detail {
+    color: var(--site-text-muted);
+}
+
+/* Academic focus and specialization */
+.education-focus {
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--site-text);
+    margin-top: 10px;
+}
+
+/* Paragraph spacing within the table */
+#education td p {
+    margin-bottom: 8px;
+}
+
+/* ==================================================
+   G. Experience
+   ================================================== */
+
+/* Experience background */
+#experience {
+    background-color: var(--site-background);
+}
+
+/* Experience category layout */
+.experience-group {
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+/* Category headings */
+.experience-group h3 {
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+/* Category accent lines */
+.experience-group .accent-line {
+    width: 32px;
+    margin: 0 0 12px;
+}
+
+/* Bootstrap accordion colour settings */
+#experience .accordion {
+    --bs-accordion-bg: var(--site-background);
+    --bs-accordion-color: var(--site-text);
+    --bs-accordion-btn-bg: var(--site-background);
+    --bs-accordion-btn-color: var(--site-text);
+    --bs-accordion-active-bg: var(--site-surface-soft);
+    --bs-accordion-active-color: var(--site-primary);
+    --bs-accordion-btn-focus-box-shadow: none;
+    --bs-accordion-btn-active-icon: var(--bs-accordion-btn-icon);
+}
+
+/* Accordion borders and dividers */
+#experience .accordion-item {
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid var(--site-border);
+    border-radius: 0;
+    margin-bottom: 0;
+}
+
+/* Accordion header */
+#experience .accordion-button {
+    font-family: "Figtree", Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.8;
+    padding: 20px 15px;
+    border-radius: 0;
+}
+
+/* Company and organization names */
+.experience-company {
+    font-family: "Lora", Georgia, serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--site-primary);
+}
+
+/* Employment dates and locations */
+.experience-date {
+    font-size: 1rem;
+    color: var(--site-secondary);
+}
+
+/* Accordion hover state */
+#experience .accordion-button.collapsed:hover {
+    background-color: var(--site-surface-muted);
+    color: var(--site-primary);
+}
+
+/* Keyboard accessibility */
+#experience .accordion-button:focus-visible {
+    outline: 2px solid var(--site-secondary);
+    outline-offset: -2px;
+}
+/* Expanded accordion heading */
+#experience .accordion-button:not(.collapsed) {
+    box-shadow: none;
+    border-bottom: 1px solid var(--site-border);
+}
+
+/* Expanded experience content */
+#experience .accordion-body {
+    background-color: var(--site-surface-soft);
+    color: var(--site-text);
+    padding: 20px 25px;
+    font-size: 1rem;
+    line-height: 1.6;
+    border-left: 2px solid var(--site-accent);
+}
+
+/* Experience topic headings */
+.experience-topic {
+    font-family: "Figtree", Arial, sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--site-secondary);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+/* Experience paragraph spacing */
+#experience .accordion-body p {
+    margin-bottom: 15px;
+}
+
+#experience .accordion-body p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==================================================
+   H. Selected Projects
+   ================================================== */
+
+/* Section background */
+#projects {
+    background-color: var(--site-surface-muted);
+}
+
+/* Section introduction */
+.projects-intro {
+    color: var(--site-text);
+    max-width: 750px;
+    margin-bottom: 30px;
+}
+
+/* Project category navigation */
+.project-tabs {
+    border-bottom: none;
+    margin-bottom: 30px;
+    gap: 12px;
+}
+
+.project-tabs .nav-item {
+    flex: 1;
+}
+
+/* Normal tab state */
+.project-tabs .nav-link {
+    width: 100%;
+    height: 100%;
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: var(--site-secondary);
+    background-color: transparent;
+    border: none;
+    border-bottom: 3px solid var(--site-lavender-border);
+    border-radius: 0;
+    padding: 15px 12px;
+    margin-bottom: 0;
+    transition: background-color 0.2s ease,
+                color 0.2s ease,
+                border-color 0.2s ease;
+}
+
+/* Hover state — muted lavender */
+.project-tabs .nav-link:hover {
+    background-color: #d0c1dc;
+    color: var(--site-primary);
+    border-bottom-color: var(--site-secondary);
+}
+
+/* Active state — champagne underline */
+.project-tabs .nav-link.active {
+    background-color: transparent;
+    color: var(--site-primary);
+    font-weight: 500;
+    border-bottom: 3px solid var(--site-active-accent);
+}
+
+/* Keyboard accessibility */
+.project-tabs .nav-link:focus-visible {
+    outline: 2px solid var(--site-primary);
+    outline-offset: 2px;
+}
+
+/* Project card layout */
+.project-card {
+    background-color: var(--site-background);
+    border: none;
+    border-radius: 0;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+/* Project category label */
+.project-category {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--site-secondary);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+/* Project title */
+.project-title {
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+
+/* University, course, year and project type */
+.project-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 1rem;
+    color: var(--site-text-muted);
+}
+
+/* Project divider */
+.project-card hr {
+    border-color: var(--site-border);
+    opacity: 1;
+    margin: 20px 0 25px;
+}
+
+/* Project keywords */
+.project-methods {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--site-secondary);
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+/* Financial analysis blocks */
+.project-analysis-block {
+    background-color: var(--site-surface-soft);
+    padding: 22px;
+    height: 100%;
+}
+
+/* Analysis block numbers */
+.project-analysis-number {
+    font-family: "Lora", Georgia, serif;
+    font-size: 1.6rem;
+    color: var(--site-secondary);
+    margin-bottom: 10px;
+}
+
+/* Analysis block accent line */
+.project-analysis-block .accent-line {
+    width: 30px;
+    margin: 10px 0 20px;
+}
+
+/* Analysis block headings */
+.project-analysis-title {
+    font-family: "Lora", Georgia, serif;
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: var(--site-primary);
+    margin-bottom: 12px;
+}
+
+/* Analysis block descriptions */
+.project-analysis-block p:last-child {
+    font-size: 1rem;
+    color: var(--site-text);
+    margin-bottom: 0;
+}
+
+/* Project figures */
+.project-figure {
+    margin: 0;
+}
+
+/* Project images */
+.project-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--site-border);
+}
+
+/* Project image captions */
+.project-caption {
+    font-size: 1rem;
+    color: var(--site-text-muted);
+    text-align: center;
+    line-height: 1.5;
+    margin-top: 10px;
+}
+
+/* Project document links */
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 35px;
+    row-gap: 12px;
+    border-top: 1px solid var(--site-border);
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+/* Individual document link */
+.project-links a {
+    display: inline-block;
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--site-primary);
+    text-decoration: none;
+    border-bottom: 1px solid var(--site-accent);
+    padding-bottom: 4px;
+}
+
+/* Document link hover effect */
+.project-links a:hover {
+    color: var(--site-secondary);
+    border-bottom-color: var(--site-secondary);
+}
+
+/* Document link keyboard focus */
+.project-links a:focus-visible {
+    outline: 2px solid var(--site-primary);
+    outline-offset: 3px;
+}
+
+/* ==================================================
+   I. Skills
+   ================================================== */
+
+/* Skills section */
+#skills {
+    background-color: var(--site-background);
+}
+
+/* Skills grid spacing */
+.skills-grid {
+    --bs-gutter-x: 40px;
+    --bs-gutter-y: 30px;
+}
+
+/* Skill category headings */
+.skill-heading {
+    font-family: "Figtree", Arial, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--site-primary);
+    padding-bottom: 15px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid var(--site-accent);
+}
+
+/* Skill badge layout */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Bootstrap badge customization */
+.skill-badge {
+    background-color: var(--site-surface-muted);
+    color: var(--site-primary);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.4;
+    padding: 8px 12px;
+    border-radius: 3px;
+    white-space: normal;
+    text-align: left;
+}
+
+/* Languages */
+.skills-languages {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    border-top: 1px solid var(--site-border);
+    margin-top: 35px;
+    padding-top: 25px;
+}
+
+.skills-languages h3 {
+    font-family: "Figtree", Arial, sans-serif;
+    font-size: 1.25rem;
+    font-weight: 500;
+    color: var(--site-primary);
+    margin: 0;
+}
+
+.skills-languages span {
+    font-size: 1rem;
+    color: var(--site-text);
+}
+
+/* ==================================================
+   J. Contact
+   ================================================== */
+
+/* Footer background and text */
+#contact {
+    background-color: var(--site-primary);
+    color: var(--site-background);
+    padding: 55px 0 25px;
+}
+
+/* Contact headings */
+#contact .section-label {
+    color: var(--site-accent);
+}
+
+#contact h2 {
+    color: var(--site-background);
+    font-size: 2.8rem;
+    margin-bottom: 14px;
+}
+
+/* Contact accent line */
+#contact .accent-line {
+    width: 56px;
+    margin: 0 0 20px;
+}
+
+/* Contact introduction */
+.contact-intro {
+    max-width: 450px;
+    color: var(--site-surface-muted);
+    font-size: 1.1rem;
+    margin-top: 0;
+}
+
+/* Contact information */
+.contact-item {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--site-footer-divider);
+}
+
+.contact-item:first-child {
+    padding-top: 0;
+}
+
+.contact-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.contact-item p {
+    margin-bottom: 0;
+}
+
+/* Contact labels */
+.contact-item .contact-label {
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--site-accent);
+    margin-bottom: 5px;
+}
+
+/* Contact hyperlinks */
+.contact-item a {
+    color: var(--site-background);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: var(--site-accent);
+    text-decoration: underline;
+}
+
+.contact-item a:focus-visible {
+    outline: 2px solid var(--site-accent);
+    outline-offset: 4px;
+}
+
+/* Footer divider */
+#contact hr {
+    border-color: var(--site-footer-divider);
+    opacity: 1;
+    margin: 35px 0 20px;
+}
+
+/* Footer bottom layout */
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Copyright */
+.copyright {
+    font-size: 1rem;
+    color: var(--site-surface-muted);
+    margin-bottom: 0;
+}
+
+/* Back to Top button */
+#contact .footer-button {
+    color: var(--site-background);
+    border: 1px solid var(--site-accent);
+    border-radius: 0;
+    font-size: 1rem;
+    padding: 8px 16px;
+}
+
+#contact .footer-button:hover {
+    background-color: var(--site-accent);
+    color: var(--site-primary);
+}
+
+#contact .footer-button:focus-visible {
+    outline: 2px solid var(--site-accent);
+    outline-offset: 3px;
+}
+
+/* ==================================================
+   K. Responsive Design
+   ================================================== */
+
+/* Tablet and smaller desktop screens */
+@media (max-width: 991.98px) {
+    /* Hero banner */
+    .hero-banner {
+        padding: 45px 0;
+    }
+
+    .hero-banner h1 {
+        font-size: 3rem;
+    }
+
+    /* Experience */
+    .experience-group {
+        margin-top: 25px;
+        margin-bottom: 30px;
+    }
+
+    .experience-company {
+        font-size: 1.2rem;
+    }
+}
+
+/* Mobile and smaller tablet screens */
+@media (max-width: 767.98px) {
+    /* Project category navigation */
+    .project-tabs .nav-item {
+        flex: 100%;
+    }
+
+    .project-tabs .nav-link {
+        text-align: left;
+    }
+
+    /* Project card layout */
+    .project-card {
+        padding: 20px;
+    }
+
+    /* Project title */
+    .project-title {
+        font-size: 1.5rem;
+    }
+
+    /* Project information */
+    .project-meta {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    /* Project document links */
+    .project-links {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Skills responsive layout */
+    .skills-grid {
+        --bs-gutter-x: 24px;
+        --bs-gutter-y: 25px;
+    }
+
+    .skills-languages {
+        gap: 12px;
+    }
+
+    .skills-languages h3 {
+        width: 100%;
+    }
+
+    /* Contact responsive layout */
+    #contact {
+        padding: 40px 0 25px;
+    }
+
+    #contact h2 {
+        font-size: 2.2rem;
+    }
+
+    .contact-intro {
+        margin-bottom: 10px;
+    }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .project-tabs .nav-link {
+        transition: none;
+    }
+}
